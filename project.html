@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Project — DAIN CHOI</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/project.css" />
+    <script src="./data/projects.js" defer></script>
+    <script src="./js/main.js" defer></script>
+    <script src="./js/project.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="site-nav__logo" href="./index.html#home" aria-label="DAIN CHOI — Home">
+          <img src="./assets/header-logo.png" alt="" />
+        </a>
+        <a class="site-nav__link" href="./index.html#home">HOME</a>
+        <a class="site-nav__link is-current" href="./index.html#work" aria-current="page">WORK</a>
+        <a class="site-nav__link" href="./index.html#about">ABOUT</a>
+      </nav>
+    </header>
+
+    <main class="project-page" id="project-page">
+      <div class="project-back-bar">
+        <a class="project-back" id="project-back" href="./index.html#work">
+          <span class="project-back__arrow" aria-hidden="true">←</span>
+          <span>Back to work</span>
+        </a>
+      </div>
+
+      <header class="project-heading">
+        <p class="project-heading__category" id="project-category"></p>
+        <h1 id="project-title">Loading project</h1>
+      </header>
+      <div class="project-visuals" id="project-visuals" aria-live="polite"></div>
+    </main>
+  </body>
+</html>

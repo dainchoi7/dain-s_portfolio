@@ -62,7 +62,7 @@ window.portfolioProjects = {
     {
       id: "V01",
       title: "역사관 홍보영상",
-      thumbnail: "./assets/thumbnails/T_V01.png",
+      thumbnail: "./assets/thumbnails/T_V01_fixed.png",
       category: "Video",
       detailMode: "video",
       detailPages: ["./assets/details/Detail_V01.png"],

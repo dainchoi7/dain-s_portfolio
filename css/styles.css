@@ -382,7 +382,7 @@ a {
 .profile-header {
   display: grid;
   align-items: center;
-  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-columns: 132px minmax(0, 1fr);
   gap: clamp(1rem, 3vw, 1.6rem);
   padding-bottom: 1.5rem;
   border-bottom: 1px solid rgb(206 220 229 / 70%);
@@ -390,7 +390,7 @@ a {
 
 .photo-placeholder {
   display: grid;
-  width: 112px;
+  width: 132px;
   aspect-ratio: 3 / 4;
   place-items: center;
   overflow: hidden;
@@ -409,14 +409,14 @@ a {
 
 .profile-summary__name {
   margin: 0;
-  font-size: 1.3rem;
+  font-size: 1.45rem;
   font-weight: 500;
   letter-spacing: 0.03em;
 }
 
 .profile-summary__korean {
   margin: 0.25rem 0 0.9rem;
-  font-size: 0.74rem;
+  font-size: 0.82rem;
 }
 
 .profile-contact {
@@ -428,14 +428,14 @@ a {
 
 .profile-contact dt {
   margin-bottom: 0.2rem;
-  font-size: 0.76rem;
+  font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: 0.1em;
 }
 
 .profile-contact dd {
   margin: 0;
-  font-size: 0.76rem;
+  font-size: 0.9rem;
   overflow-wrap: anywhere;
 }
 
@@ -446,7 +446,7 @@ a {
 
 .resume-section h3 {
   margin: 0 0 0.65rem;
-  font-size: 0.88rem;
+  font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.07em;
 }
@@ -464,7 +464,7 @@ a {
 }
 
 .resume-list li {
-  font-size: 0.76rem;
+  font-size: 0.9rem;
   line-height: 1.7;
 }
 
@@ -483,7 +483,7 @@ a {
 .resume-entry__period,
 .resume-entry__content {
   min-width: 0;
-  font-size: 0.76rem;
+  font-size: 0.9rem;
   line-height: 1.7;
 }
 
@@ -513,7 +513,7 @@ a {
 
 .site-footer__thanks {
   margin: 0;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   line-height: 1.7;
 }
 
@@ -522,7 +522,7 @@ a {
   align-items: center;
   gap: 0.45rem;
   color: var(--color-ink);
-  font-size: 0.7rem;
+  font-size: 0.76rem;
   text-decoration: none;
 }
 
@@ -545,7 +545,7 @@ a {
 
 .site-footer__copyright {
   margin: 0.1rem 0 0;
-  font-size: 0.58rem;
+  font-size: 0.62rem;
   letter-spacing: 0.08em;
 }
 
@@ -632,15 +632,15 @@ a {
   }
 
   .letter-copy__signoff {
-    top: 63%;
-    font-size: 0.95rem;
+    top: 55%;
+    font-size: 0.88rem;
   }
 
   .scroll-cue {
-    right: 10%;
-    bottom: 15%;
+    right: 7%;
+    bottom: 6%;
     gap: 0.4rem;
-    font-size: 0.56rem;
+    font-size: 0.5rem;
   }
 
   .work {
@@ -669,6 +669,29 @@ a {
   .profile-contact {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.5rem 0.75rem;
+  }
+
+  .profile-summary__name {
+    font-size: 1.3rem;
+  }
+
+  .profile-summary__korean {
+    font-size: 0.74rem;
+  }
+
+  .profile-contact dt,
+  .profile-contact dd {
+    font-size: 0.76rem;
+  }
+
+  .resume-section h3 {
+    font-size: 0.88rem;
+  }
+
+  .resume-list li,
+  .resume-entry__period,
+  .resume-entry__content {
+    font-size: 0.76rem;
   }
 
   .resume-card {

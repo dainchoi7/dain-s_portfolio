@@ -37,6 +37,19 @@
         <h1 id="project-title">Loading project</h1>
       </header>
       <div class="project-visuals" id="project-visuals" aria-live="polite"></div>
+      <nav class="project-switcher" id="project-switcher" aria-label="Project navigation"></nav>
     </main>
+    <dialog class="image-lightbox" id="image-lightbox" aria-label="Enlarged project image">
+      <div class="image-lightbox__toolbar" aria-label="Image controls">
+        <button class="image-lightbox__control" id="image-zoom-out" type="button" aria-label="Zoom out">−</button>
+        <span class="image-lightbox__zoom-level" id="image-zoom-level" aria-live="polite">100%</span>
+        <button class="image-lightbox__control" id="image-zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button class="image-lightbox__fit" id="image-zoom-fit" type="button">Fit</button>
+        <button class="image-lightbox__close" id="image-lightbox-close" type="button" aria-label="Close image">×</button>
+      </div>
+      <div class="image-lightbox__viewport" id="image-lightbox-viewport">
+        <img class="image-lightbox__image" id="image-lightbox-image" alt="" />
+      </div>
+    </dialog>
   </body>
 </html>

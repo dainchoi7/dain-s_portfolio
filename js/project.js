@@ -279,6 +279,7 @@ function renderSlider(pages) {
 }
 
 function renderVideo(item, pages) {
+  visualsElement.classList.add("project-visuals--video");
   if (pages.length) renderVerticalPages(pages);
   if (!item.video) return;
 

@@ -69,6 +69,11 @@
   gap: clamp(1.75rem, 4vw, 3.5rem);
 }
 
+.project-visuals--video,
+.project-visuals--video .project-detail__image-list {
+  gap: 0;
+}
+
 .project-detail__image-list,
 .project-video-wrap {
   width: min(100%, 1200px);
